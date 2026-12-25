@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#43090d">
+  <meta name="description" content="A little anniversary surprise made with love.">
+  <title>A Little Anniversary Surprise</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Tailwind utilities are generated in the browser; no npm install is needed. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme{
+      --color-maroon: #5b1527;
+      --color-maroon-deep: #26070e;
+      --color-rose: #c94362;
+      --color-cream: #fff4ed;
+      --color-paper: #fffaf2;
+      --font-display: "Baloo 2", sans-serif;
+      --font-hand: "Caveat", cursive;
+      --font-script: Sacramento, cursive;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Caveat:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Turn the music on" aria-pressed="false" title="Play our song">♫</button>
+  <audio id="anniversary-song" src="audio/anniversary-song.mp3" loop preload="none"></audio>
+  <main id="app" class="stage" aria-live="polite"></main>
+</body>
+</html>
